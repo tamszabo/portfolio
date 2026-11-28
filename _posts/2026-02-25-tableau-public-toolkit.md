@@ -1,10 +1,10 @@
 ---
 layout: post
-title: "The Analyst's Toolkit: Why Tableau Public is Your Ultimate Stage"
+title: "The Analyst's Toolkit: Tableau Public"
 date: 2026-02-25
 image: /assets/images/2-tableau-toolkit.png
 categories: [Career, DataViz, Data Analysis]
-description: "Tableau Public is more than a free tool — it's the most powerful career-building platform in the data world. Here's how I use it and how it changed my career."
+description: "Tableau Public is free, and it's the best place I know to learn from other people's dashboards and show your own. Here's how I use it."
 series: "The Analyst's Toolkit"
 series_part: 1
 author: Tamas Szabo
@@ -12,31 +12,31 @@ author: Tamas Szabo
 
 # 📊 The Analyst's Toolkit I.
 
-Kicking off my Analyst's Toolkit series, I have to start with my first "best friend": **[Tableau Public](https://public.tableau.com/en-us/s/download)**.
+I'm starting my Analyst's Toolkit series with my first "best friend": **[Tableau Public](https://public.tableau.com/en-us/s/download)**.
 
-But before I tell you why I love it, I have to tell you how I found it.
+First, how I found it.
 
-## My Catalyst for BI
+## How I found Tableau
 
-My journey into Business Intelligence started with a challenge. Back when I was working at **Intrum**, our tool of choice was **QlikSense**. For about a year, I fought with it, trying to bend the data to my will, building complex calculations, and constantly feeling limited by the tool rather than empowered by it.
+At **Intrum**, our tool was **QlikSense**. I spent about a year fighting with it, bending the data to my will, building complex calculations, and feeling limited by the tool instead of helped by it.
 
-That frustration became my motivation. I knew there had to be other ways to visualize data, so I started exploring **Tableau** on my own time. That curiosity changed my career. Soon after, I joined **Starschema**, where I had the absolute luxury of working alongside some of the best data analysts in Hungary. Seeing what the pros could do with Tableau was a revelation.
+That got annoying enough that I started exploring **Tableau** on my own time. Not long after, I joined **Starschema**, where I got to work alongside some of the best data analysts in Hungary. Watching what they could do with Tableau showed me how much I still had to learn.
 
-## More Than Just a Free Tool
+## It's not a "lite" version
 
-If you think Tableau Public is just a "lite" version of the professional software, you're missing the point. It is the most powerful career-building platform in the data world.
+Tableau Public looks like a cut-down version of the paid software. For building a career, it's the most useful tool I know.
 
-### Steal with Pride (The Analyst's Secret)
+### Steal with pride
 
-One of the best features of the platform is you can download any public workbook and see exactly how the world's best developers structured their containers, built their calculated fields, and achieved that clean "SaaS" look.
+You can download any public workbook and open it up to see how it was built: how the developer set up the containers, wrote the calculated fields, and got that clean "SaaS" look.
 
-A great place to start: search for [Viz of the Day](https://public.tableau.com/app/discover/viz-of-the-day) picks and download the ones that impress you. Reverse-engineer them. That's how you level up faster than any course can teach you.
+Start by searching [Viz of the Day](https://public.tableau.com/app/discover/viz-of-the-day) picks and download the ones that impress you. Then reverse-engineer them. It's faster than most courses.
 
-## My Work in Action: The Nerazzurri Success
+## Inter Milan
 
-To show you what this looks like in practice, I stepped away from corporate KPIs and focused on a lifelong passion: **Inter Milan**.
+For my own project I stepped away from corporate KPIs and built something about a lifelong passion: **Inter Milan**.
 
-Being a massive Nerazzurri fan, I wanted to showcase the club's recent success through a professional lens. Applying the same executive-style clarity I used at Hyundai to the Beautiful Game. It's one thing to say Inter is successful. It's another to see the data prove it.
+I'm a massive Nerazzurri fan, and I wanted to show the club's recent success with the same executive-style clarity I used at Hyundai. Anyone can say Inter are doing well. The data shows how well.
 
 <div class="not-prose my-12 group">
     <a href="https://public.tableau.com/views/InterSeasonStats/Inter" target="_blank" class="block overflow-hidden rounded-3xl border border-[#3c6e71] shadow-2xl transition-all duration-500 hover:border-[#3c6e71] hover:shadow-[#3c6e71]/20">
@@ -53,9 +53,9 @@ Being a massive Nerazzurri fan, I wanted to showcase the club's recent success t
     </a>
 </div>
 
-## Learn from the Masters
+## Who to learn from
 
-I didn't reach Senior level by guessing. If you want to level up, these three resources are non-negotiable:
+I didn't reach Senior level by guessing. If you want to level up, start with these three:
 
 <div class="not-prose grid grid-cols-1 md:grid-cols-3 gap-4 my-8">
     <a href="https://www.youtube.com/@vizwiz" target="_blank" class="group flex flex-col gap-2 p-5 bg-[#2a2a2a]/40 border border-[#3c6e71] rounded-2xl hover:border-[#3c6e71] transition-all">
@@ -75,9 +75,9 @@ I didn't reach Senior level by guessing. If you want to level up, these three re
     </a>
 </div>
 
-## The Takeaway: Just Do It
+## Just do it
 
-The biggest lesson I learned from my time at Starschema and my transition to international roles is this: **you can only learn this by doing.**
+The biggest lesson from my years at Starschema and the move into international roles: **you only learn this by doing it.**
 
 **Just do it.**
 
