@@ -1,10 +1,10 @@
 ---
 layout: post
-title: "Coolors: Crafting Premium, Accessible Data Products"
+title: "Coolors: Color Palettes for Dashboards"
 date: 2026-03-03
 image: "/assets/images/4-coolors-palette.png"
 categories: [Career, DataViz, Data Analysis]
-description: "Color isn't decoration. It's communication. Here's how I use Coolors to build palettes that are visually authoritative, accessible, and strategically focused."
+description: "Color isn't decoration, it's communication. Here's how I use Coolors to build dashboard palettes that look professional, work for color-blind users, and point the eye at what matters."
 series: "The Analyst's Toolkit"
 series_part: 3
 author: Tamas Szabo
@@ -12,41 +12,41 @@ author: Tamas Szabo
 
 # 🎨 The Analyst's Toolkit III.
 
-In high-end analytics, a dashboard is more than a collection of charts. It is a **Premium Product**. To build a tool that executives actually use, you must balance three pillars: **Visual Authority**, **Universal Accessibility**, and **Strategic Emphasis**.
+A dashboard is more than a collection of charts. If you want executives to actually use it, color has to do three jobs: look professional, work for everyone, and show people where to look first.
 
-My secret weapon is: [Coolors.co](https://coolors.co/).
+The tool I use for this is [Coolors.co](https://coolors.co/).
 
-## 💎 Pillar 1: Visual Authority & Style
-A premium feel comes from intentionality. Using Coolors, I move away from software defaults to create bespoke palettes:
-* **Cohesive Tones:** Whether I need a crisp **Dark Mode** for a command center or a **Light & Airy** look for a monthly PDF report, I can generate palettes that match a brand's DNA perfectly.
-* **Thematic Search:** From seasonal themes like *Christmas* to industry-specific vibes like *Space*, searching by topic ensures the dashboard feels like the subject matter it represents.
+## 💎 1. Style
+A professional look comes from making choices on purpose. With Coolors I move away from software defaults and build my own palettes:
+* **Matching tones:** Whether I need a crisp **Dark Mode** for a command center or a **Light & Airy** look for a monthly PDF report, I can generate a palette that fits the brand.
+* **Thematic search:** I can search by topic, from seasonal themes like *Christmas* to industry vibes like *Space*, so the dashboard feels like its subject.
 
-## 👓 Pillar 2: Universal Accessibility
-A premium product is a product everyone can use.
-* **Eye Sensitivity & Contrast:** High-contrast palettes can be exhausting; low-contrast ones are unreadable. Coolors helps me find the *sweet spot* of comfort and clarity.
-* **Color Blindness Checks:** I use built-in simulators to ensure my *Red vs. Green* KPIs are still distinguishable for the **8% of men** who have color vision deficiency. If they can't read the status, the dashboard has failed its primary mission.
+## 👓 2. Accessibility
+A dashboard should work for everyone who uses it.
+* **Eye comfort and contrast:** High-contrast palettes are tiring to look at, and low-contrast ones are unreadable. Coolors helps me find the middle.
+* **Color blindness checks:** I use the built-in simulators to check that *Red vs. Green* KPIs are still distinguishable for the **8% of men** with color vision deficiency. If they can't read the status, the dashboard isn't doing its job.
 
-## 🎯 Pillar 3: Strategic Emphasis
-The most common mistake in design is trying to make everything *pop*. If everything is bold, nothing is.
-* **The 60-30-10 Rule:** I use Coolors to pick a neutral primary (60%), a secondary brand color (30%), and a high-contrast **Action Color** (10%) to highlight critical insights.
-* **Directing the Eye:** By using a muted palette for background data and a vibrant *Indigo* for the most important KPI, I tell the user exactly where to look first.
+## 🎯 3. Emphasis
+The most common design mistake is making everything *pop*. If everything is bold, nothing is.
+* **The 60-30-10 rule:** I pick a neutral primary color (60%), a secondary brand color (30%), and a high-contrast **action color** (10%) for the key insights.
+* **Directing the eye:** I keep background data muted and use a vibrant *Indigo* for the most important KPI, so the user knows where to look first.
 
 ---
 
-## 🔗 From Figma to Tableau: The Workflow
-As I detailed in my [Figma Blueprint post](/blog/figma-blueprint/), the design starts in Figma using the **Coolors Plugin**. I lock in the palette during the mockup phase so that by the time I move into Tableau, every color choice is already validated.
+## 🔗 From Figma to Tableau
+As I wrote in my [Figma Blueprint post](/blog/figma-blueprint/), the design starts in Figma with the **Coolors plugin**. I lock in the palette at the mockup stage, so by the time I'm in Tableau the colors are already settled.
 
-## ⚙️ Implementation: Custom Palettes in Tableau
-To bring that premium feel into Tableau, you must go beyond the default color palettes by modifying your **Preferences.tps** file.
+## ⚙️ Custom palettes in Tableau
+To use your own palette in Tableau, edit your **Preferences.tps** file instead of relying on the default palettes.
 
 1. **Locate:** Go to **Documents > My Tableau Repository**.
 2. **Edit:** Open **Preferences.tps** in a text editor (VS Code or Notepad both work).
-3. **Inject:** Add your hex codes inside the file. See the code below.
+3. **Add:** Put your hex codes inside the file. See the code below.
 
-> **Pro Tip:** For a detailed breakdown of palette types, check the [Official Tableau Documentation](https://help.tableau.com/current/pro/desktop/en-us/formatting_create_custom_colors.htm).
+> **Pro Tip:** For more on palette types, see the [official Tableau documentation](https://help.tableau.com/current/pro/desktop/en-us/formatting_create_custom_colors.htm).
 
-### 🎁 Download My Favorite Palettes
-I've curated a collection of my favorite consultancy-ready palettes from *Black & Gold Elegance* to *Ocean Sunset*. Click below to expand the code, then copy it into your Preferences file:
+### 🎁 My favorite palettes
+Here are some palettes I like, from *Black & Gold Elegance* to *Ocean Sunset*. Expand the code below and copy it into your Preferences file:
 
 <details class="bg-[#252525]/50 rounded-xl border border-[#2a2a2a] p-4 mt-6">
 <summary class="cursor-pointer font-bold text-[#4a8e91] hover:text-[#6aacaf] list-none flex justify-between items-center">
