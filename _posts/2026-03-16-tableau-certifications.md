@@ -8,7 +8,7 @@ description: "Five Tableau certifications: what each one tests and costs, how I 
 author: Tamas Szabo
 ---
 
-# 馃帗 A Guide to Tableau Certifications
+# A Guide to Tableau Certifications
 
 I hold the Tableau Desktop Foundations certification, which was called Desktop Specialist when I took it.
 
