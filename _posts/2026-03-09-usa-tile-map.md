@@ -4,41 +4,41 @@ title: "How to Build a USA Tile Map in Tableau (Where Every State Gets Equal Spa
 date: 2026-03-09
 image: /assets/images/5-usa-tilemap.png
 categories: [DataViz, Data Analysis]
-description: "Rhode Island is about 430x smaller than Alaska but does that make it less important to your analysis? Here's how to build a tile map in Tableau where every state gets equal visual weight."
+description: "Rhode Island is about 430x smaller than Alaska, but is it 430x less important to your analysis? Here's how to build a tile map in Tableau where every state gets equal visual weight."
 author: Tamas Szabo
 ---
 
-# 🗺️ The Problem With Standard US Maps
+# 🗺️ The problem with standard US maps
 
-If you've ever put US state data on a geographic map in Tableau, you already know the frustration. Alaska dominates the top-left corner. Texas and California eat up most of the visual real estate. Meanwhile Rhode Island, Connecticut, Delaware or the other smaller states that might be *critical* to your analysis are practically invisible.
+If you've ever put US state data on a geographic map in Tableau, you know the problem. Alaska dominates the top-left corner. Texas and California take up most of the space. Rhode Island, Connecticut, Delaware and the other small states, which might matter a lot to your analysis, are almost invisible.
 
-The standard choropleth map is geographically accurate, but analytically misleading. It encodes area as importance, when what you actually care about is the *data value* in each state.
+A standard choropleth map is geographically accurate but misleading for analysis. It encodes area as importance, when what you care about is the *data value* in each state.
 
-The solution is a **tile map**. A grid layout where every state gets an equal-sized cell, positioned to loosely mirror the actual geography of the US. Same spatial intuition, zero distortion.
+The fix is a **tile map**: a grid where every state gets an equal-sized cell, placed to loosely mirror real US geography. You keep the spatial intuition without the distortion.
 
-Here's exactly how I build mine in Tableau.
-
----
-
-## 🧠 The Core Idea
-
-Instead of plotting states on a real map, we assign each state an **x (Column) and y (Row) coordinate** in a grid. Tableau then plots them as a scatter chart, and we use shapes or square marks to fill each cell.
-
-The result: a layout that *feels* geographically familiar: the Northeast is still top-right, the Southeast is still bottom-right, Alaska sits in the top-left but every state occupies identical space. Rhode Island is just as visible as Texas.
-
-This technique gives you a better chance to analyze the US market state by state. You can assign any shape, color, size, or label to each state cell, and you can reposition individual states simply by changing a coordinate value.
+Here's how I build mine in Tableau.
 
 ---
 
-## ⚙️ Step 1: The Four Calculated Fields
+## 🧠 The core idea
 
-You need four calculations. Create each one in Tableau via **Analysis > Create Calculated Field**.
+Instead of plotting states on a real map, you give each state an **x (Column) and y (Row) coordinate** on a grid. Tableau plots them like a scatter chart, and square marks fill each cell.
+
+The result still *feels* geographically familiar. The Northeast is top-right, the Southeast is bottom-right, and Alaska sits in the top-left. But every state takes up the same space, so Rhode Island is as visible as Texas.
+
+This makes it easier to analyze your US market state by state. You can assign any shape, color, size or label to a tile, and you can move a state by changing one coordinate value.
+
+---
+
+## ⚙️ Step 1: The four calculated fields
+
+You need four calculations. Create each one via **Analysis > Create Calculated Field**.
 
 ---
 
 ### Calculation 1 — State Name
 
-This is your anchor field. If your data source already has a **State** field with full state names, you can use that directly. If not, create this mapping from whatever identifier you have (abbreviation, FIPS code, etc.). The key requirement is that the names match exactly across all four calculations.
+This is your anchor field. If your data already has a **State** field with full names, use that. If not, build this mapping from whatever identifier you have (abbreviation, FIPS code, etc.). The names have to match exactly across all four calculations.
 
 <details class="bg-[#252525]/50 rounded-xl border border-[#2a2a2a] p-4 my-6">
 <summary class="cursor-pointer font-bold text-[#4a8e91] hover:text-[#6aacaf] list-none flex justify-between items-center">
@@ -106,7 +106,7 @@ END</pre>
 
 ### Calculation 2 — State Abbreviation
 
-Used as the label inside each tile. Two-letter abbreviations keep tiles readable at any size.
+Used as the label in each tile. Two-letter abbreviations stay readable at any size.
 
 <details class="bg-[#252525]/50 rounded-xl border border-[#2a2a2a] p-4 my-6">
 <summary class="cursor-pointer font-bold text-[#4a8e91] hover:text-[#6aacaf] list-none flex justify-between items-center">
@@ -174,7 +174,7 @@ END</pre>
 
 ### Calculation 3 — Column (X coordinate)
 
-This places each state along the horizontal axis. The values range from 1 (far west) to 11 (far northeast), loosely mirroring real US geography.
+This places each state on the horizontal axis, from 1 (far west) to 11 (far northeast), loosely following real geography.
 
 <details class="bg-[#252525]/50 rounded-xl border border-[#2a2a2a] p-4 my-6">
 <summary class="cursor-pointer font-bold text-[#4a8e91] hover:text-[#6aacaf] list-none flex justify-between items-center">
@@ -242,7 +242,7 @@ END</pre>
 
 ### Calculation 4 — Row (Y coordinate)
 
-This places each state along the vertical axis. Row 1 is the top (Alaska, Maine), Row 8 is the bottom (Hawaii, Florida, Texas).
+This places each state on the vertical axis. Row 1 is the top (Alaska, Maine) and Row 8 is the bottom (Hawaii, Florida, Texas).
 
 <details class="bg-[#252525]/50 rounded-xl border border-[#2a2a2a] p-4 my-6">
 <summary class="cursor-pointer font-bold text-[#4a8e91] hover:text-[#6aacaf] list-none flex justify-between items-center">
@@ -308,24 +308,24 @@ END</pre>
 
 ---
 
-## 🛠 Step 2: Build the View
+## 🛠 Step 2: Build the view
 
-Once your four calculated fields are ready:
+Once the four fields exist:
 
-1. Drag **Column** to Columns and **Row** to Rows on the sheet.
-2. Right-click both pills and set them to **Dimension** (from Measure). This prevents Tableau from aggregating the coordinates.
-3. Change the mark type to Square. This gives each state an equal-sized filled tile.
-4. Drag **State Abbreviation** to Label. Center align it so it sits in the middle of each square.
-5. Drag your metric (e.g. sales, revenue, order, or whatever your data contains) to Color.
+1. Drag **Column** to Columns and **Row** to Rows.
+2. Right-click both pills and set them to **Dimension** (from Measure). This stops Tableau from aggregating the coordinates.
+3. Change the mark type to Square. Each state now gets an equal-sized filled tile.
+4. Drag **State Abbreviation** to Label and center-align it so it sits in the middle of each square.
+5. Drag your metric (sales, revenue, orders, or whatever your data contains) to Color.
 
 <div class="p-6 bg-[#3c6e71]/5 border-l-4 border-[#3c6e71] rounded-r-2xl my-8">
     <h4 class="text-white font-bold mb-2">💡 Pro Tip: Hide the Headers</h4>
-    <p class="text-[#b0bfc0] text-sm">Right-click the Column and Row axes and select <strong>Show Header</strong> to toggle them off. The numeric axis labels add nothing to the viz and hiding them gives you a much cleaner, more polished dashboard with no extra configuration needed.</p>
+    <p class="text-[#b0bfc0] text-sm">Right-click the Column and Row axes and untick <strong>Show Header</strong>. The numeric labels add nothing to the viz, and hiding them makes the dashboard much cleaner.</p>
 </div>
 
 ---
 
-## 🎨 Step 3: Why This Layout Beats a Standard Map
+## 🎨 Step 3: Why use a tile map
 
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6 my-8 not-prose">
     <div class="p-6 bg-[#2a2a2a]/40 border border-[#3c6e71] rounded-2xl">
@@ -348,13 +348,13 @@ Once your four calculated fields are ready:
     </div>
 </div>
 
-The real power shows up when you need the viewer to compare all 50 states at once.
+It matters most when the viewer needs to compare all 50 states at once.
 
 ---
 
-## 📊 See It in Action
+## 📊 See it in action
 
-Here's a live example using this exact technique — US job demand data mapped across all 50 states with equal tile sizes:
+Here's a live example of this technique: US job demand data across all 50 states, with equal-sized tiles.
 
 <div class="not-prose my-10">
     <div class="aspect-video w-full rounded-2xl overflow-hidden border border-[#3c6e71] shadow-2xl">
@@ -370,11 +370,11 @@ Here's a live example using this exact technique — US job demand data mapped a
 
 ---
 
-## 🔑 The Key Insight
+## 🔑 The key insight
 
-The tile map isn't just a design preference. When your data has a value for every state and you need a viewer to make fair comparisons across all of them, equal-area representation is the *correct* choice.
+When your data has a value for every state and the viewer needs to compare them fairly, equal-area tiles are the right choice.
 
-Saving the coordinates as calculated fields also means the grid travels with your workbook. Copy the four calculations into any new Tableau project and your tile map scaffold is ready in under a minute.
+Because the coordinates are calculated fields, the grid travels with your workbook. Copy the four calculations into a new Tableau project and the scaffold is ready in under a minute.
 
 <div class="not-prose mt-12 p-8 bg-[#3c6e71]/5 border border-[#3c6e71]/20 rounded-3xl text-center space-y-4">
     <h3 class="text-white font-bold text-xl">Want to use this in your own workbook?</h3>
