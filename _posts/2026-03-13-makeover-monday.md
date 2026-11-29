@@ -1,10 +1,10 @@
 ---
 layout: post
-title: "Makeover Monday: The Weekly Habit That Sharpens Every Analyst"
+title: "Makeover Monday: The Weekly Habit That Keeps Me Sharp"
 date: 2026-03-13
 image: /assets/images/6-makeover-monday.png
 categories: [Career, DataViz, Data Analysis]
-description: "Makeover Monday is the best weekly practice habit in data visualization. Here's how I use it to stay sharp, build my portfolio, and think like a better analyst — one dataset at a time."
+description: "Makeover Monday is the weekly practice habit I'd recommend to any analyst. Here's how I use it to stay sharp and build a public portfolio, one dataset at a time."
 series: "The Analyst's Toolkit"
 series_part: 4
 author: Tamas Szabo
@@ -12,29 +12,25 @@ author: Tamas Szabo
 
 # 📅 The Analyst's Toolkit IV.
 
-Every musician practices scales. Every athlete does drills. Every writer keeps a journal.
-
-Data analysts? We use **[Makeover Monday](https://www.makeovermonday.co.uk/)**.
+Musicians practice scales and athletes run drills. Data analysts have **[Makeover Monday](https://www.makeovermonday.co.uk/)**.
 
 ---
 
-## 🔄 What Is Makeover Monday?
+## 🔄 What is Makeover Monday?
 
-Makeover Monday is a free, weekly data visualization challenge. Every week, the organizers publish a dataset and an existing chart. Your job is simple: **take the data, redesign the visual, and share it.**
+Makeover Monday is a free weekly data visualization challenge. Each week the organizers publish a dataset and an existing chart. Your job is to **take the data, redesign the visual, and share it.**
 
-No brief. No boss. No stakeholder asking for an Excel export.
+There's no brief, no boss and no stakeholder asking for an Excel export. Just you, the data and a blank Tableau canvas.
 
-Just you, the data, and a blank Tableau canvas.
-
-The community has been running since 2016, with thousands of submissions published on Tableau Public every week. That means you're not just practicing in isolation but you're contributing to one of the largest open data viz communities in the world.
+The community has run since 2016, with thousands of submissions on Tableau Public over the years. You're not practicing alone. You're part of one of the largest open data viz communities.
 
 ---
 
-## 🏋️ Why I Treat It as a Weekly Drill
+## 🏋️ Why I treat it as a weekly drill
 
-When I joined **Starschema**, I was surrounded by analysts who were exceptional at Tableau. The gap between where I was and where they were felt enormous. Reading documentation wasn't closing it. Watching tutorials wasn't closing it either.
+When I joined **Starschema**, I was surrounded by analysts who were exceptional at Tableau, and the gap between us felt enormous. Reading the documentation didn't close it. Watching tutorials didn't either.
 
-What actually moved the needle was deliberate repetition on real datasets. Makeover Monday gave me exactly that.
+What moved the needle was deliberate repetition on real datasets, and Makeover Monday gave me that.
 
 Here's what a typical week looks like for me:
 
@@ -56,31 +52,31 @@ Here's what a typical week looks like for me:
     </div>
 </div>
 
-That's it. Three to four hours per week, consistently applied over months, compounds into a skill level that no course can replicate.
+Three to four hours a week, kept up for months, adds up.
 
 ---
 
-## 💡 What It Actually Teaches You
+## 💡 What it actually teaches
 
-Most analysts think Makeover Monday is about making prettier charts. It isn't. After years of doing it, here's what it actually trains:
+Most analysts think Makeover Monday is about making prettier charts. After years of doing it, I think it trains something else:
 
-**Critical thinking about existing visuals.** Every week starts with the same question: *what is wrong with this chart?* After a year of asking that question weekly, you develop an instinct for spotting bad data communication instantly: in client dashboards, in board presentations, in your own work.
+**Critical thinking about existing visuals.** Every week starts with the same question: *what is wrong with this chart?* After a year of asking it, you start spotting bad data communication right away, in client dashboards, in board presentations and in your own work.
 
-**Speed.** The self-imposed time constraint teaches you to make a good decision in two minutes rather than a perfect decision in two hours. That speed is exactly what separates senior analysts from junior ones in a corporate environment.
+**Speed.** The self-imposed time limit teaches you to make a good decision in two minutes instead of a perfect one in two hours. In a corporate environment, that speed is a big part of what separates senior analysts from junior ones.
 
-**Breadth of data domains.** One week it's financial markets. The next it's global health data. Then climate, then sport, then economics. Each dataset forces you to think about what chart type actually fits *this* data and not the chart type you're most comfortable with.
+**Breadth.** One week it's financial markets, the next it's global health data. Then climate, sport, economics. Each dataset makes you ask which chart type fits *this* data, not which one you're most comfortable with.
 
-**A public portfolio, built automatically.** Every submission you publish becomes a Tableau Public viz with a shareable URL. By the end of a year, you have 40+ pieces of work, spanning dozens of topics and chart types, all publicly visible to recruiters and clients.
+**A public portfolio, built as you go.** Every submission you publish becomes a Tableau Public viz with a shareable URL. After a year you have 40+ pieces across dozens of topics and chart types, all visible to recruiters and clients.
 
 ---
 
-## 📊 My Entry: Financial Markets
+## 📊 My entry: financial markets
 
-To show you what this looks like in practice, here's one of my own Makeover Monday submissions: a redesign of a financial markets dataset.
+Here's one of my own submissions: a redesign of a financial markets dataset.
 
-The original chart presented the data as a dense table with conditional formatting. Readable, yes. But it buried the trend and forced the viewer to do the analytical work themselves.
+The original chart was a dense table with conditional formatting. Readable, but it buried the trend and made the viewer do the analysis themselves.
 
-My redesign focused on making the market movement immediately legible: pulling the signal out of the noise so the viewer understands the story before they read a single number.
+My redesign makes the market movement obvious, so the viewer gets the story before reading a single number.
 
 <div class="not-prose my-10">
     <div class="w-full rounded-2xl overflow-hidden border border-[#3c6e71] shadow-2xl">
@@ -121,16 +117,16 @@ My redesign focused on making the market movement immediately legible: pulling t
 
 ---
 
-## 🚀 How to Get Started
+## 🚀 How to get started
 
-If you've never participated before, the barrier is lower than you think:
+If you've never taken part, it's easier to start than you think:
 
 1. Go to **[makeovermonday.co.uk](https://www.makeovermonday.co.uk/)** and download the current week's dataset.
 2. Open Tableau Public (free) and build something in under two hours.
 3. Publish to your Tableau Public profile.
 4. Share it on LinkedIn or X with the hashtag **#MakeoverMonday**.
 
-That's the entire process. 
+That's the whole process.
 
 <div class="p-6 bg-[#3c6e71]/5 border-l-4 border-[#3c6e71] rounded-r-2xl my-8">
     <h4 class="text-white font-bold mb-2">💡 One rule I follow</h4>
@@ -139,13 +135,13 @@ That's the entire process.
 
 ---
 
-## 🔑 The Takeaway
+## 🔑 The takeaway
 
-Tableau Public gave me the stage. Figma gave me the blueprint. Coolors gave me the palette. But Makeover Monday gave me the **repetitions**.
+Tableau Public gave me the stage. Figma gave me the blueprint. Coolors gave me the palette. Makeover Monday gave me the **repetitions**.
 
-Skill in data visualization is not built by reading about it. It's built by doing it, weekly, on real data, in public, under a self-imposed deadline and then honestly reviewing the gap between what you made and what the best submissions looked like.
+You don't get good at data visualization by reading about it. You get good by doing it weekly, on real data, in public, under a deadline you set yourself, and then looking honestly at the gap between your viz and the best submissions.
 
-That gap closes faster than you'd expect. But only if you show up every week.
+That gap closes faster than you'd expect, as long as you keep showing up.
 
 <div class="not-prose mt-12 p-8 bg-[#3c6e71]/5 border border-[#3c6e71]/20 rounded-3xl text-center space-y-4">
     <h3 class="text-white font-bold text-xl">The Toolkit Series continues</h3>
@@ -161,7 +157,7 @@ That gap closes faster than you'd expect. But only if you show up every week.
 <div class="p-8 bg-[#3c6e71]/5 border border-[#3c6e71]/20 rounded-3xl space-y-4">
     <p class="text-[#4a8e91] font-black text-xs uppercase tracking-widest">Join the Challenge</p>
     <h3 class="text-white font-bold text-xl leading-snug">Try Makeover Monday yourself</h3>
-    <p class="text-[#b0bfc0] text-sm">Every Monday, a new dataset. Free, open to everyone, and genuinely the best Tableau practice you'll find.</p>
+    <p class="text-[#b0bfc0] text-sm">Every Monday, a new dataset. Free, open to everyone, and the best Tableau practice I know of.</p>
     <a href="https://www.makeovermonday.co.uk/" target="_blank"
        class="inline-block border border-[#3c6e71] text-[#4a8e91] hover:bg-[#3c6e71] hover:text-white font-bold px-6 py-3 rounded-xl transition-all text-sm uppercase tracking-widest">
         makeovermonday.co.uk →
